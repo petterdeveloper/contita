@@ -1,0 +1,437 @@
+body, html {
+    height: 100%;
+    margin: 0;
+}
+.main-content {
+  flex: 1; /* El contenido principal ocupa todo el espacio disponible */
+}
+
+
+/* fuente */
+.roboto-regular {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.roboto-medium {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.roboto-bold {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+
+.video-container {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: relative; /* Esto permite posicionar el contenido sobre el video */
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centrar el contenido exactamente en el medio */
+    text-align: center; /* Centra el texto y el botón horizontalmente */
+    color: #3535cd; /* Color del texto para contraste con el video */
+}
+
+nav, footer{
+  background: linear-gradient(
+    to left,
+    #d9d9d9 18%,  /* Azul oscuro en el 18% */
+    #d9d9d9 57%,   /* Azul más brillante en el 57% */
+    #d9d9d9 100%   /* Azul claro en el inicio */
+  );
+  /* background-color: #60ACBF; */
+}
+
+.degradado{
+  background: linear-gradient(
+    to left,
+    #3535CD 18%,  /* Azul oscuro en el 18% */
+    #3535CD 57%,   /* Azul más brillante en el 57% */
+    #3535CD 100%   /* Azul claro en el inicio */
+  );
+}
+
+.degradado2{
+  background: linear-gradient(
+    to right,
+    #3535CD 18%,  /* Azul oscuro en el 18% */
+    #3535CD 57%,   /* Azul más brillante en el 57% */
+    #3535CD 100%   /* Azul claro en el inicio */
+  );
+}
+
+h1 {
+    font-family: 'Roboto', sans-serif; /* Fuente personalizada */
+    font-size: 4rem; /* Tamaño de fuente más grande */
+    font-weight: 700; /* Negrita */
+}
+
+
+
+button:hover, button:focus {
+    transform: scale(1.4); /* Efecto de escala al pasar el mouse */
+    cursor: pointer;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+
+/* carousel css */
+
+.center-carousel{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.center-carousel > .mt-4 { width: 100%; }
+.services-carousel { width: 100%; }
+
+.services-carousel {
+  position: relative;
+  padding: 0 3.5rem;
+  container-type: inline-size;
+}
+.services-carousel .carousel-inner {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  padding: 1rem .25rem;
+  touch-action: pan-y;
+  will-change: transform;
+}
+.services-carousel .carousel-item {
+  /* Bootstrap oculta los slides inactivos por defecto; aquí el carrusel
+     continuo necesita mantener todas las tarjetas en la pista visible. */
+  display: flex !important;
+  flex: 0 0 20% !important;
+  width: 20% !important;
+  margin-right: 0;
+  padding: 0 .5rem;
+  transition: transform .9s cubic-bezier(.22,.61,.36,1);
+  min-width: 0;
+}
+.services-carousel .carousel-item > .service-card-link {
+  display: flex;
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+.services-carousel .card {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  flex: 1 1 auto;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  box-shadow: 2px 6px 8px rgba(22, 22, 26, .18);
+  border: 0;
+  border-radius: 8px;
+  transform-origin: center;
+  transition: transform .65s cubic-bezier(.22,.61,.36,1), box-shadow .65s ease;
+  will-change: transform;
+}
+.services-carousel .carousel-item:hover {
+  position: relative;
+  z-index: 5;
+}
+.services-carousel .carousel-item:hover > .service-card-link > .card,
+.services-carousel .card:hover {
+  z-index: 10;
+  transform: scale(1.09) translateY(-5px) !important;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, .22);
+}
+.services-carousel .card-header,
+.services-carousel .card-body { border-radius: 0 !important; }
+.services-carousel .card-header {
+  flex: 0 0 16%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5cqi;
+}
+.services-carousel .card-header h5 {
+  margin: 0;
+  font-size: 4.5cqi !important;
+  line-height: 1.1;
+}
+.services-carousel .card-body {
+  flex: 1 1 38%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 2.5cqi;
+  font-size: 3cqi !important;
+  line-height: 1.25;
+}
+#carouselExampleControls.services-carousel .card-body .card-text {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  margin-bottom: 0;
+  font-size: 3cqi !important;
+  line-height: 1.25;
+}
+#carouselExampleControls.services-carousel .service-explore {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1cqi;
+  margin-top: 1.5cqi;
+  padding-top: 1.5cqi;
+  padding-right: 2cqi;
+  padding-bottom: 1.5cqi;
+  padding-left: 2cqi;
+  border-radius: .6cqi;
+  background: transparent;
+  color: #fff;
+  font-size: 3cqi;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease;
+  cursor: pointer;
+}
+#carouselExampleControls.services-carousel .service-explore:hover,
+#carouselExampleControls.services-carousel .service-explore:focus-visible {
+  background-color: #fff;
+  color: #3535CD;
+}
+  .carousel-control-prev,
+  .carousel-control-next {
+    background-color: #3535CD;
+    width: 3.3cqi;
+    height: 3.3cqi;
+    border-radius: .6cqi;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: .9;
+  }
+  .services-carousel .carousel-control-prev:hover,
+  .services-carousel .carousel-control-next:hover,
+  .services-carousel .carousel-control-prev:focus,
+  .services-carousel .carousel-control-next:focus {
+    transform: translateY(-50%);
+  }
+  .services-carousel .card .img-wrapper {
+      flex: 1 1 46%;
+      min-height: 0;
+      max-width: none;
+      height: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 2cqi;
+      overflow: hidden;
+      background-color: #A6A6A6;
+  }
+  .card img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+  }
+  .services-carousel .card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .75s cubic-bezier(.22,.61,.36,1);
+    will-change: transform;
+  }
+  .services-carousel .carousel-item:hover .card .img-wrapper img {
+    transform: scale(1.045);
+  }
+
+  .services-carousel .carousel-item:hover{
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .services-carousel .carousel-item,
+    .services-carousel .carousel-inner,
+    .services-carousel .carousel-item { transition: none !important; }
+  }
+
+
+  /* Estilos básicos para los enlaces de la barra de navegación */
+.nav-link {
+  position: relative;
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: color 0.3s;
+  font-size: 20px;
+  font-family: 'Open Sans';
+}
+
+/* Estilo para el pseudo-elemento que crea la línea de subrayado */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: rgb(255, 0, 0);
+  transition: width 0.3s;
+}
+
+
+.nav-link:hover::after, .nav-link:focus::after {
+  width: 100%;  /* Hace que la línea se extienda completamente */
+}
+
+.iconscolor{
+  margin-right: 10px;
+  font-size: 40px;
+  color: #024B9D;
+}
+
+.background-image {
+  /* Establecer la altura del contenedor si es necesario, ajusta según tus necesidades */
+  height: 70vh; /* Esto hará que tome el alto completo de la pantalla */
+  background-image: url('../resources/img/fondo/fondo1.jpg'); /* Ruta a la imagen de fondo */
+  background-position: center; /* Centra la imagen en el contenedor */
+  background-repeat: no-repeat; /* Evita que la imagen se repita */
+  background-size: cover; /* Asegura que la imagen cubra completamente el contenedor */
+}
+
+.background-image2 {
+  /* Establecer la altura del contenedor si es necesario, ajusta según tus necesidades */
+  height: 70vh; /* Esto hará que tome el alto completo de la pantalla */
+  background-image: url('../resources/img/fondo/fondo2.jpg'); /* Ruta a la imagen de fondo */
+  background-position: center; /* Centra la imagen en el contenedor */
+  background-repeat: no-repeat; /* Evita que la imagen se repita */
+  background-size: cover; /* Asegura que la imagen cubra completamente el contenedor */
+}
+
+.background-image3 {
+  /* Establecer la altura del contenedor si es necesario, ajusta según tus necesidades */
+  height: 70vh; /* Esto hará que tome el alto completo de la pantalla */
+  background-image: url('../resources/img/fondo/fondo3.jpg'); /* Ruta a la imagen de fondo */
+  background-position: center; /* Centra la imagen en el contenedor */
+  background-repeat: no-repeat; /* Evita que la imagen se repita */
+  background-size: cover; /* Asegura que la imagen cubra completamente el contenedor */
+}
+
+.nav-link {
+  position: relative;
+  color:  #C40027 !important;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: color 0.3s;
+  font-size: 30px;
+}
+
+
+
+.container-flex {
+  display: flex;
+  flex-direction: column;
+  /* height: 100%;  hacer footer hasta abajo*/
+}
+
+
+/* sobreponer */
+.dimensiones{
+  width: 50%;
+  height: 30%;
+  background-color: white;
+  /* centrar vertical y horizontalmente */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: 10% 0 0 -25%; /* aplicar a top y al margen izquierdo un valor negativo para completar el centrado del elemento hijo */
+}
+
+/* icono parte superior derecha */
+.language-switcher {
+  position: fixed; /* O puedes usar `absolute` si el contenedor padre tiene `position: relative` */
+  top: 10px; /* Ajusta la distancia desde la parte superior */
+  right: 40px; /* Ajusta la distancia desde la derecha */
+  z-index: 1000; /* Asegúrate de que esté sobre otros elementos */
+  font-size: 24px; /* Tamaño del icono */
+  cursor: pointer; /* Cambia el cursor para indicar que es clickable */
+  color: white;
+}
+
+/* Opcional: Estilo para el hover */
+.language-switcher:hover {
+  color: #ff0000; /* Cambia el color al hacer hover */
+}
+
+/* Pantalla muy grande */
+@media (min-width: 1500px) {
+  h2{
+    font-size: 60px;
+  }
+  h4{
+    font-size: 40px;
+  }
+  
+}
+
+.btn-primary {
+background-color: #C40027 ;
+border-color: #C40027 ;
+color: #EFF0EF ;
+}
+
+.btn-primary:hover  {
+  background-color: #C40027 ;
+  border-color: #C40027 ;
+  color: #EFF0EF;
+  }
+
+  .fs-5 {
+    text-align: justify;
+
+  }
+
+.pt-4{  
+  text-align: justify;
+}
+
+.mb-1{
+  text-align: justify;
+}
+
+/* Mantiene exactamente cinco tarjetas visibles en cualquier zoom. */
+#carouselExampleControls.services-carousel .carousel-inner > .carousel-item {
+  display: flex !important;
+  flex: 0 0 20% !important;
+  width: 20% !important;
+  max-width: 20% !important;
+}
