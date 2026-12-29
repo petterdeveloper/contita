@@ -357,6 +357,11 @@ a {
   background-size: cover; /* Asegura que la imagen cubra completamente el contenedor */
 }
 
+.background-image-with-white-sides {
+  margin-left: .2cm;
+  margin-right: .2cm;
+}
+
 .background-image2 {
   /* Establecer la altura del contenedor si es necesario, ajusta según tus necesidades */
   height: 70vh; /* Esto hará que tome el alto completo de la pantalla */
