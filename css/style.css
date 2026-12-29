@@ -106,6 +106,7 @@ a {
   align-items: center;
   justify-content: center;
   height: 100%;
+  
 }
 .center-carousel > .mt-4 { width: 100%; }
 .services-carousel { width: 100%; }
@@ -167,11 +168,11 @@ a {
   justify-content: center;
 }
 .services-carousel .card {
-  width: 18.48rem;
+  width: 22.176rem;
   max-width: 100%;
   height: auto !important;
   aspect-ratio: 22 / 30 !important;
-  flex: 0 1 18.48rem;
+  flex: 0 1 22.176rem;
   margin: 0;
   overflow: hidden;
   display: flex;
@@ -179,7 +180,7 @@ a {
   container-type: inline-size;
   box-shadow: 2px 6px 8px rgba(22, 22, 26, .18);
   border: 0;
-  border-radius: 8px;
+  border-radius: 3px;
   transform-origin: center;
   transition: transform .65s cubic-bezier(.22,.61,.36,1), box-shadow .65s ease;
   will-change: transform;
@@ -234,7 +235,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 1cqi;
-  margin-top: 1.5cqi;
+  margin-top: auto;
   padding-top: 1.5cqi;
   padding-right: 2cqi;
   padding-bottom: 0;
