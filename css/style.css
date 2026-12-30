@@ -719,3 +719,23 @@ body.services-page{display:flex;flex-direction:column;min-height:100vh;height:au
 .services-page .contact{display:flex;flex-wrap:wrap;font-size:17px}
 .services-page .contact a+a{margin-left:31px;padding-left:32px;border-left:1px solid #b9c5d4}
 .services-page .social{display:flex;gap:28px;font-size:20px}
+
+/* ===== Navbar y footer de las páginas de servicio ===== */
+.cards-page nav.navbar{background:#fdfeff;border-bottom:1px solid #e3ebf2;margin:0;padding:0 37px;min-height:70px;flex-wrap:nowrap;font-family:'Plus Jakarta Sans',sans-serif}
+.cards-page .brand{display:flex;align-items:center;gap:15px;padding:0;margin:0}
+.cards-page .brand-mark{width:45px;height:43px;border-radius:11px;background:radial-gradient(circle at 28% 43%,#00b4e0 5px,transparent 6px),radial-gradient(circle at 70% 62%,#fff 4px,transparent 5px),linear-gradient(135deg,#0b3a60,#14588c)}
+.cards-page .brand-name{display:flex;flex-direction:column;line-height:1.05;color:#0d3a5f}
+.cards-page .brand-name strong{font-size:22px;font-weight:800}
+.cards-page .brand-name em{font-style:normal;font-weight:500;color:#14699c}
+.cards-page .brand-name small{font-size:14px;font-weight:700;color:#0090c4}
+.cards-page .navbar .navbar-collapse{flex-basis:auto;flex-grow:1;justify-content:flex-end!important;margin:0!important}
+.cards-page .navbar-nav{flex-direction:row;gap:47px}
+.cards-page .navbar .nav-link{padding:0;line-height:68px;font-size:19px;color:#4a586c!important}
+.cards-page .navbar .nav-link.active,.cards-page .navbar .nav-link:hover{color:#0d3a5f!important}
+.cards-page .navbar .nav-link::after{height:3px;background:#00b4e0;bottom:-1px}
+.cards-page .navbar .nav-link.active::after{width:100%}
+.cards-page footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;min-height:66px;padding:0 37px;background:#e8eef5;border-top:1px solid #d3dde8;font-family:Inter,system-ui,sans-serif}
+.cards-page footer a{color:#4a586c}
+.cards-page .contact{display:flex;flex-wrap:wrap;font-size:17px}
+.cards-page .contact a+a{margin-left:31px;padding-left:32px;border-left:1px solid #b9c5d4}
+.cards-page .social{display:flex;gap:28px;font-size:20px}

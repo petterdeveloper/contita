@@ -11,30 +11,27 @@
 
     <link rel="shortcut icon" href="resources/icons/cont.ico" type="image/x-icon">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=cards-navbar">
 
     
     
 </head>
-<body>
+<body class="cards-page">
     
-    <nav class="navbar navbar-expand-lg ">
-        <a class="navbar-brand navbar-logo-link" href="index.html">
-            <img src="resources/icons/pie2.png" width="160" height="40" alt="">
+    <nav class="navbar navbar-expand-lg">
+        <a class="navbar-brand navbar-logo-link brand" href="index.html" aria-label="Contita Fiscal, inicio">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name"><strong>CONTITA<em>FISCAL</em></strong><small>Lo hacemos por ti</small></span>
         </a>
-        <div class="collapse navbar-collapse justify-content-end m-3" id="navbarNav">
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
             <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html"><i class="bi bi-house"></i><font color="#3535CD"><b>Inicio</b></font></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="home.html"><i class="bi bi-terminal"></i> <font color="#3535CD"><b> Servicios</b></font> </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="card1.html#"><i class="bi bi-telephone"></i> <font color="#3535CD"><b>Contacto</b></font></a>
-                </li>
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="home.html">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="home.html#quienes-somos">Quiénes somos</a></li>
+                <li class="nav-item"><a class="nav-link" href="home.html#contacto">Contacto</a></li>
             </ul>
         </div> 
     </nav>
@@ -206,20 +203,16 @@
       </div>
     </div>
 
-    <footer class="d-flex flex-wrap justify-content-between align-items-center gap-3 py-3 my-4 border-top flex-shrink-0">
-  <div class="px-3 text-nowrap">
-    <a href="card1.html#" class="d-block text-body-secondary text-decoration-none lh-sm">
-      <span class="d-block">administracion@elcontitafiscal.com</span>
-      <span class="d-block">(+52) 449 113 55 33</span>
-      <span class="d-block">© 2024 El Contita Fiscal</span>
-    </a>
+<footer id="contacto">
+  <div class="contact">
+    <a href="mailto:administracion@elcontitafiscal.com">administracion@elcontitafiscal.com</a>
+    <a href="tel:+524491135533">(+52) 449 113 55 33</a>
   </div>
-
-  <ul class="nav flex-nowrap list-unstyled px-3 mb-0 iconscolor">
-    <li class="ms-3"><a class="text-body-secondary" href="card1.html#" aria-label="Twitter"><i class="bi bi-twitter iconscolor"></i></a></li>
-    <li class="ms-3"><a class="text-body-secondary" href="card1.html#" aria-label="Facebook"><i class="bi bi-facebook iconscolor"></i></a></li>
-    <li class="ms-3"><a class="text-body-secondary" href="card1.html#" aria-label="Instagram"><i class="bi bi-instagram iconscolor"></i></a></li>
-  </ul>
+  <div class="social">
+    <a href="card1.html#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+    <a href="card1.html#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    <a href="card1.html#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+  </div>
 </footer>
 
 
