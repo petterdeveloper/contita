@@ -549,3 +549,173 @@ color: #EFF0EF ;
   width: 33.3333% !important;
   max-width: 33.3333% !important;
 }
+
+
+/* ===== Portada (index.html) ===== */
+.welcome-page { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+.welcome-page *, .welcome-page *::before, .welcome-page *::after { box-sizing: border-box; }
+
+.welcome {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  background: #1b3a5a; /* se ve mientras carga el video */
+}
+
+/* capa azul sobre el video */
+.welcome::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(24, 55, 86, .76), rgba(22, 56, 90, .84));
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100% - 2rem, 60rem);
+  padding: 2rem 0;
+  text-align: center;
+  color: #fff;
+}
+.welcome-content p, .welcome-content h1 { margin: 0; }
+
+.welcome-greeting {
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  font-weight: 600;
+  color: #dce8f3;
+}
+
+.welcome-logo {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1rem 0 2.25rem;
+  text-align: left;
+}
+.welcome-mark {
+  display: grid;
+  grid-template-columns: repeat(2, .8rem);
+  gap: .45rem;
+  place-content: center;
+  width: clamp(3.8rem, 6vw, 5rem);
+  aspect-ratio: 1;
+  background: rgba(255, 255, 255, .14);
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 1.1rem;
+}
+.welcome-mark i { height: .8rem; border-radius: 50%; background: #fff; }
+.welcome-mark i:first-child, .welcome-mark i:last-child { background: #00b4e0; }
+
+.welcome-name { display: flex; flex-direction: column; }
+.welcome-name strong {
+  font-size: clamp(2.5rem, 5vw, 3.9rem);
+  font-weight: 800;
+  line-height: 1;
+}
+.welcome-name span {
+  margin-top: .35rem;
+  font-size: clamp(1.05rem, 2vw, 1.55rem);
+  font-weight: 700;
+  letter-spacing: .32em;
+  color: #00b4e0;
+}
+
+.welcome-content .welcome-title {
+  max-width: 57rem;
+  font-family: inherit;
+  font-size: clamp(1.7rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, .25);
+}
+
+.welcome-content .welcome-tagline {
+  margin-top: 1.75rem;
+  font-size: clamp(1.2rem, 2.1vw, 1.75rem);
+  font-weight: 600;
+  color: #00b4e0;
+}
+
+.welcome-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7rem;
+  min-width: 17rem;
+  margin-top: 2.25rem;
+  padding: 1.2rem 2rem;
+  border-radius: .75rem;
+  background: linear-gradient(100deg, #0090c4, #00b4e0);
+  box-shadow: 0 14px 36px rgba(0, 180, 224, .38);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.welcome-cta:hover {
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 18px 42px rgba(0, 180, 224, .55);
+}
+.welcome-cta:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-cta { transition: none; }
+}
+
+/* ===== Servicios (home.html) ===== */
+body.services-page{display:flex;flex-direction:column;min-height:100vh;height:auto;font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 45% 45%,#d9f0f9,#eaf5fc 55%,#f5f9fd)}
+.services-page nav.navbar{background:#fdfeff;border-bottom:1px solid #e3ebf2;margin:0;padding:0 37px;min-height:70px;flex-wrap:nowrap;font-family:'Plus Jakarta Sans',sans-serif}
+.services-page .brand{display:flex;align-items:center;gap:15px;padding:0;margin:0}
+.services-page .brand-mark{width:45px;height:43px;border-radius:11px;background:radial-gradient(circle at 28% 43%,#00b4e0 5px,transparent 6px),radial-gradient(circle at 70% 62%,#fff 4px,transparent 5px),linear-gradient(135deg,#0b3a60,#14588c)}
+.services-page .brand-name{display:flex;flex-direction:column;line-height:1.05;color:#0d3a5f}
+.services-page .brand-name strong{font-size:22px;font-weight:800}
+.services-page .brand-name em{font-style:normal;font-weight:500;color:#14699c}
+.services-page .brand-name small{font-size:14px;font-weight:700;color:#0090c4}
+.services-page .navbar .navbar-collapse{flex-basis:auto;flex-grow:1;justify-content:flex-end!important;margin:0!important}
+.services-page .navbar-nav{flex-direction:row;gap:47px}
+.services-page .navbar .nav-link{padding:0;line-height:68px;font-size:19px;color:#4a586c!important}
+.services-page .navbar .nav-link.active,.services-page .navbar .nav-link:hover{color:#0d3a5f!important}
+.services-page .navbar .nav-link::after{height:3px;background:#00b4e0;bottom:-1px}
+.services-page .navbar .nav-link.active::after{width:100%}
+
+.services-page .container-flex{flex:1;justify-content:center;padding:40px 37px}
+.services-page .center-carousel{margin:0!important;height:auto}
+.services-page .center-carousel>.mt-4{margin:0!important}
+.services-page #carouselExampleControls{padding:0}
+.services-page #carouselExampleControls .carousel-inner{padding:6px 0}
+.services-page #carouselExampleControls .carousel-inner>.carousel-item{flex:0 0 41.6%!important;width:41.6%!important;max-width:41.6%!important;padding:0 38px 0 0}
+.services-page #carouselExampleControls .card{width:100%;flex:1 1 auto;height:622px!important;aspect-ratio:auto!important;border-radius:17px;background:#fff;box-shadow:0 4px 14px rgba(13,58,95,.08);transform:none!important}
+.services-page #carouselExampleControls .card:hover{box-shadow:0 8px 22px rgba(13,58,95,.16)}
+.services-page #carouselExampleControls .card-header{flex:0 0 63px;padding:0 12px;background:linear-gradient(100deg,#0b3a60,#136097);border-bottom:2px solid #00b4e0}
+.services-page #carouselExampleControls .card-header h5{font:800 24px 'Plus Jakarta Sans',sans-serif!important;color:#fff;text-align:center}
+.services-page #carouselExampleControls .card .img-wrapper{flex:0 0 242px;margin:0}
+.services-page #carouselExampleControls .card-body{flex:1;padding:21px 29px 22px}
+.services-page #carouselExampleControls .card-body .card-text{font-size:19px!important;line-height:27px;color:#46546a;text-align:left;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.services-page #carouselExampleControls.services-carousel .service-explore{justify-content:center;gap:9px;min-height:53px;padding:0 12px;border-radius:10px;background:linear-gradient(100deg,#0090c4,#00b4e0);box-shadow:0 10px 22px rgba(0,180,224,.28);color:#fff;font:700 18px 'Plus Jakarta Sans',sans-serif}
+.services-page #carouselExampleControls.services-carousel .service-explore:hover,.services-page #carouselExampleControls.services-carousel .service-explore:focus-visible{background:#0b4c78;color:#fff}
+
+.services-page .carousel-nav{display:flex;align-items:center;gap:16px;width:max-content;margin:16px auto 0;padding:0 18px;height:50px;background:#fff;border:1px solid #e3ebf2;border-radius:99px;box-shadow:0 4px 12px rgba(13,58,95,.08)}
+.services-page .carousel-nav>button[class^="carousel-control"]{position:static;width:36px;height:36px;padding:0;border:0;background:none;opacity:1;transform:none;color:#0d3a5f;font-size:0}
+.services-page .carousel-control-prev::before,.services-page .carousel-control-next::before{content:"‹";font:700 30px/1 Inter,sans-serif}
+.services-page .carousel-control-next::before{content:"›"}
+.services-page .carousel-nav [class$="-icon"]{display:none}
+.services-page .carousel-nav .service-indicators{gap:11px;padding:0}
+.services-page #carouselExampleControls .service-indicators button{width:12px;height:12px;background:#c9d3e0}
+.services-page #carouselExampleControls .service-indicators button.active,.services-page #carouselExampleControls .service-indicators button[aria-pressed="true"]{width:29px;background:#0d3a5f}
+.services-page button:focus-visible{outline:2px solid #00b4e0;outline-offset:2px}
+
+.services-page footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;min-height:66px;padding:0 37px;background:#e8eef5;border-top:1px solid #d3dde8}
+.services-page footer a{color:#4a586c}
+.services-page .contact{display:flex;flex-wrap:wrap;font-size:17px}
+.services-page .contact a+a{margin-left:31px;padding-left:32px;border-left:1px solid #b9c5d4}
+.services-page .social{display:flex;gap:28px;font-size:20px}
